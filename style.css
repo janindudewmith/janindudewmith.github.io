@@ -91,75 +91,44 @@ a:focus-visible {
   font-size: 14px;
   line-height: 1.55;
 }
-.profile h2 {
-  font-size: 19px;
-  margin: 0 0 8px;
-  border: none;
-}
-.profile p {
-  margin: 4px 0 12px;
-}
-.profile img {
+.profile .profile-photo {
   display: block;
-  width: 155px;
+  width: 210px;
   max-width: 100%;
   height: auto;
+  border: 1px solid var(--rule);
   border-radius: 50%;
-  margin: 0 0 18px;
+  padding: 4px;
+  margin-bottom: 16px;
+}
+.profile h2 {
+  font-size: 22px;
+  color: var(--text);
+  margin: 0 0 12px;
 }
 .links {
-  /* Academic profile links */
-
-  .links {
-    display: grid;
-    gap: 12px;
-    margin-top: 20px;
-    font-size: 15px;
-  }
-
-  .links a,
-  .links span {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    color: #494e52;
-    text-decoration: none;
-  }
-
-  .links a:hover {
-    color: var(--link);
-    text-decoration: underline;
-  }
-
-  .links i {
-    width: 18px;
-    flex-shrink: 0;
-    font-size: 16px;
-    text-align: center;
-  }
-
-  /* Academic and social media brand colours */
-
-  .links .ai-orcid {
-    color: #a6ce39;
-  }
-
-  .links .fa-github {
-    color: #181717;
-  }
-
-  .links .fa-linkedin {
-    color: #0077b5;
-  }
-
-  .links .fa-researchgate {
-    color: #494e52;
-  }
-
-  .links .ai-google-scholar {
-    color: #494e52;
-  }
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+  font-size: 16px;
 }
+.links > * {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text);
+  text-decoration: none;
+}
+.links a:hover {
+  text-decoration: underline;
+}
+.links i {
+  flex: 0 0 17px;
+  font-size: 17px;
+  text-align: center;
+}
+.links .fa-github { color: #181717; }
+.links .fa-linkedin { color: #0077b5; }
 main {
   min-width: 0;
   max-width: 840px;
@@ -329,11 +298,6 @@ main article.project h3 {
 main article.project h3 a {
   font-weight: 600;
 }
-.profile img {
-  width: 170px;
-  height: 170px;
-  object-fit: cover;
-}
 .footerlink {
   margin-left: auto;
 }
@@ -344,13 +308,3 @@ main .detail-figure {
   margin: 14px 0;
 }
 
-.profile .profile-photo {
-  width: 175px;
-  height: 175px;
-  object-fit: cover;
-  object-position: center;
-  border-radius: 50%;
-  border: 1px solid #e5e5e5;
-  padding: 4px;
-  margin-bottom: 18px;
-}
