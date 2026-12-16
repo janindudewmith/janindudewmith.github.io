@@ -63,6 +63,8 @@ a:focus-visible {
   text-decoration: none;
 }
 .navlinks {
+  margin-inline-start: auto;
+  justify-content: flex-end;
   display: flex;
   flex-wrap: wrap;
   gap: 9px 24px;
@@ -106,18 +108,14 @@ a:focus-visible {
   color: var(--text);
   margin: 0 0 12px;
 }
-.profile .appointment {
-  margin-bottom: 6px;
-  font-weight: 600;
-}
-.profile .interests {
+.profile .profile-bio {
   margin: 0;
 }
 .profile-contacts {
   list-style: none;
   margin: 24px 0 0;
   padding: 0;
-  font-size: 16px;
+  font-size: 15px;
   line-height: 24px;
 }
 .profile-contacts li {
@@ -138,7 +136,8 @@ a:focus-visible {
   font-size: 16px;
   text-align: center;
 }
-.profile-contacts a:hover { text-decoration: underline; }
+.profile-contacts a:hover > span,
+.profile-contacts a:focus-visible > span { text-decoration: underline; }
 .profile-contacts .fa-github { color: #181717; }
 .profile-contacts .fa-linkedin { color: #0077b5; }
 main {
