@@ -113,31 +113,34 @@ a:focus-visible {
 .profile .interests {
   margin: 0;
 }
-.links {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  line-height: 24px;
-  gap: 12px;
-  margin-top: 24px;
+.profile-contacts {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
   font-size: 16px;
+  line-height: 24px;
 }
-.links > * {
-  display: grid;
-  grid-template-columns: 18px minmax(0, 1fr);
+.profile-contacts li {
+  margin: 0;
+}
+.profile-contacts li + li {
+  margin-top: 13px;
+}
+.profile-contacts li > * {
+  display: flex;
   align-items: center;
   gap: 12px;
   color: var(--text);
   text-decoration: none;
 }
-.links a:hover {
-  text-decoration: underline;
-}
-.links i {
-  font-size: 17px;
+.profile-contacts i {
+  flex: 0 0 18px;
+  font-size: 16px;
   text-align: center;
 }
-.links .fa-github { color: #181717; }
-.links .fa-linkedin { color: #0077b5; }
+.profile-contacts a:hover { text-decoration: underline; }
+.profile-contacts .fa-github { color: #181717; }
+.profile-contacts .fa-linkedin { color: #0077b5; }
 main {
   min-width: 0;
   max-width: 840px;
