@@ -286,7 +286,7 @@ footer {
 }
 
 /* Page navigation and project entries */
-.navlinks a[aria-current="page"] {
+.navlinks a[aria-current] {
   color: var(--heading);
   font-weight: 600;
   border-bottom: 2px solid var(--link);
