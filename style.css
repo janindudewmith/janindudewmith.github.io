@@ -330,9 +330,48 @@ ul,ol {
   color:var(--muted);
 }
 
-.project,.record,.credential {
+.project,.record {
   border-bottom:1px solid var(--line);
   padding:20px 0;
+}
+
+.credential {
+  padding:24px 0;
+  border-bottom:1px solid var(--line);
+}
+
+.credential-with-badge {
+  --badge-size:120px;
+  display:grid;
+  grid-template-columns:var(--badge-size) minmax(0,1fr);
+  gap:24px;
+  align-items:center;
+}
+
+.credential-badge {
+  width:var(--badge-size);
+  height:var(--badge-size);
+  display:grid;
+  place-items:center;
+}
+
+.credential-badge img {
+  display:block;
+  width:auto;
+  height:auto;
+  max-width:100%;
+  max-height:100%;
+  object-fit:contain;
+}
+
+.credential-details { min-width:0; }
+.credential h3 { margin-top:0; font-size:22px; }
+.credential .meta { font-size:16px; margin-bottom:0; }
+.credential .actions { margin:10px 0 0; }
+.credential .actions a { padding:3px 10px; }
+
+@media(max-width:850px) {
+  .credential-with-badge { --badge-size:84px; gap:16px; }
 }
 
 .project:first-of-type {
