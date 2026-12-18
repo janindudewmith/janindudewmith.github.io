@@ -1,12 +1,47 @@
+@font-face {
+  font-family:"Source Serif 4";
+  src:url("/assets/fonts/sourceserif4.woff2") format("woff2");
+  font-style:normal;
+  font-weight:400 700;
+  font-display:swap;
+}
+
+@font-face {
+  font-family:"Source Serif 4";
+  src:url("/assets/fonts/sourceserif4-italic.woff2") format("woff2");
+  font-style:italic;
+  font-weight:400 700;
+  font-display:swap;
+}
+
+@font-face {
+  font-family:"Source Sans 3";
+  src:url("/assets/fonts/sourcesans3.woff2") format("woff2");
+  font-style:normal;
+  font-weight:400 700;
+  font-display:swap;
+}
+
+@font-face {
+  font-family:"Source Sans 3";
+  src:url("/assets/fonts/sourcesans3-italic.woff2") format("woff2");
+  font-style:italic;
+  font-weight:400 700;
+  font-display:swap;
+}
+
 :root {
   color-scheme:light;
-  --bg:#fcfcfb;
-  --text:#1b2025;
-  --muted:#56626d;
-  --accent:#224e79;
-  --line:#dce1e4;
+  --bg:#fff;
+  --text:#24292f;
+  --muted:#626970;
+  --accent:#245a81;
+  --line:#e2e5e8;
   --soft:#edf2f5;
-  --sans:system-ui,-apple-system,'Segoe UI',sans-serif;
+  --sans:"Source Sans 3",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --serif:"Source Serif 4",Georgia,serif;
+  --sidebar:240px;
+  --column-gap:68px;
 }
 
 :root[data-theme=dark] {
@@ -31,7 +66,7 @@ body {
   margin:0;
   background:var(--bg);
   color:var(--text);
-  font:16px/1.65 var(--sans);
+  font:19px/1.65 var(--serif);
 }
 
 [hidden] {
@@ -75,9 +110,9 @@ header {
 }
 
 .mast,.layout,footer {
-  max-width:1240px;
+  max-width:1180px;
   margin:auto;
-  padding-inline:32px;
+  padding-inline:24px;
 }
 
 .mast {
@@ -88,7 +123,7 @@ header {
 }
 
 .brand {
-  font:650 20px var(--sans);
+  font:650 23px var(--serif);
   margin-right:auto;
   white-space:nowrap;
 }
@@ -104,7 +139,7 @@ nav {
 }
 
 nav a {
-  font:15px/1.4 var(--sans);
+  font:500 16px/1.4 var(--sans);
   padding-block:22px 19px;
   border-bottom:3px solid transparent;
 }
@@ -123,16 +158,28 @@ nav a[aria-current],nav a:hover {
   font:15px var(--sans);
 }
 
+.theme {
+  border:0;
+  min-width:44px;
+  min-height:44px;
+}
+.theme:hover { color:var(--accent); }
+
+@media(min-width:1051px) {
+  .brand { flex:0 0 calc(var(--sidebar) + var(--column-gap) - 18px); margin:0; }
+  nav { flex:1; justify-content:space-between; gap:10px; }
+}
+
 .layout {
   display:grid;
-  grid-template-columns:254px minmax(0,1fr);
-  gap:clamp(50px,6vw,86px);
+  grid-template-columns:var(--sidebar) minmax(0,1fr);
+  gap:var(--column-gap);
   padding-block:46px 72px;
 }
 
 aside {
   align-self:start;
-  font:14px/1.55 var(--sans);
+  font:16px/1.5 var(--sans);
   color:var(--muted);
 }
 
@@ -144,7 +191,7 @@ aside {
 }
 
 .portrait {
-  width:228px;
+  width:220px;
   height:auto;
   border:1px solid var(--line);
   padding:5px;
@@ -153,7 +200,7 @@ aside {
 }
 
 aside h2 {
-  font:650 22px/1.25 var(--sans);
+  font:650 25px/1.25 var(--serif);
   margin:19px 0 9px;
   color:var(--text);
 }
@@ -207,7 +254,7 @@ aside p {
 
 main {
   min-width:0;
-  max-width:810px;
+
 }
 
 h1,h2,h3 {
@@ -216,19 +263,22 @@ h1,h2,h3 {
 }
 
 h1 {
-  font-size:clamp(26px,2.4vw,32px);
+  font-size:clamp(30px,2.7vw,38px);
+  font-weight:650;
   margin:0 0 28px;
   padding-bottom:16px;
   border-bottom:1px solid var(--line);
 }
 
 h2 {
-  font-size:22px;
+  font-size:27px;
+  font-weight:600;
   margin:36px 0 14px;
 }
 
 h3,.project h2 {
-  font-size:20px;
+  font-size:23px;
+  font-weight:600;
   margin:8px 0 10px;
 }
 
@@ -236,14 +286,25 @@ p {
   margin:0 0 16px;
 }
 
-main p {
-  max-width:76ch;
+ol.papers {
+  padding-inline-start:1.6em;
+}
+.papers li::marker {
+  font:500 16px var(--sans);
+  color:var(--muted);
+}
+.papers h3 {
+  font-size:22px;
+  text-wrap:wrap;
+}
+.papers .actions a {
+  padding:3px 10px;
 }
 
 .identity {
-  font-size:17px;
+  font-size:19px;
   line-height:1.5;
-  color:var(--accent);
+  color:var(--text);
   font-weight:600;
 }
 
@@ -265,7 +326,7 @@ ul,ol {
 }
 
 .meta,.date,figcaption,.counts {
-  font-size:14px;
+  font-size:15px;
   color:var(--muted);
 }
 
@@ -462,7 +523,7 @@ footer {
     gap:5px;
   }
   body {
-    font-size:16px;
+    font-size:17px;
   }
   .identity {
     font-size:16px;
