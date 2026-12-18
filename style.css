@@ -6,7 +6,6 @@
   --accent:#224e79;
   --line:#dce1e4;
   --soft:#edf2f5;
-  --serif:Georgia,'Times New Roman',serif;
   --sans:system-ui,-apple-system,'Segoe UI',sans-serif;
 }
 
@@ -32,7 +31,7 @@ body {
   margin:0;
   background:var(--bg);
   color:var(--text);
-  font:18px/1.65 var(--serif);
+  font:16px/1.65 var(--sans);
 }
 
 [hidden] {
@@ -89,7 +88,7 @@ header {
 }
 
 .brand {
-  font:bold 23px var(--serif);
+  font:650 20px var(--sans);
   margin-right:auto;
   white-space:nowrap;
 }
@@ -105,7 +104,7 @@ nav {
 }
 
 nav a {
-  font:16px/1.4 var(--sans);
+  font:15px/1.4 var(--sans);
   padding-block:22px 19px;
   border-bottom:3px solid transparent;
 }
@@ -133,7 +132,7 @@ nav a[aria-current],nav a:hover {
 
 aside {
   align-self:start;
-  font:15px/1.55 var(--sans);
+  font:14px/1.55 var(--sans);
   color:var(--muted);
 }
 
@@ -154,7 +153,7 @@ aside {
 }
 
 aside h2 {
-  font:bold 26px/1.2 var(--serif);
+  font:650 22px/1.25 var(--sans);
   margin:19px 0 9px;
   color:var(--text);
 }
@@ -217,19 +216,19 @@ h1,h2,h3 {
 }
 
 h1 {
-  font-size:clamp(32px,3.3vw,40px);
+  font-size:clamp(26px,2.4vw,32px);
   margin:0 0 28px;
   padding-bottom:16px;
   border-bottom:1px solid var(--line);
 }
 
 h2 {
-  font-size:26px;
+  font-size:22px;
   margin:36px 0 14px;
 }
 
 h3,.project h2 {
-  font-size:23px;
+  font-size:20px;
   margin:8px 0 10px;
 }
 
@@ -242,10 +241,10 @@ main p {
 }
 
 .identity {
-  font-size:21px;
+  font-size:17px;
   line-height:1.5;
   color:var(--accent);
-  font-weight:bold;
+  font-weight:600;
 }
 
 ul,ol {
@@ -440,7 +439,7 @@ footer {
     margin-bottom:26px;
   }
   aside h2 {
-    font-size:22px;
+    font-size:20px;
     margin:0 0 5px;
   }
   aside p {
@@ -463,10 +462,10 @@ footer {
     gap:5px;
   }
   body {
-    font-size:17px;
+    font-size:16px;
   }
   .identity {
-    font-size:19px;
+    font-size:16px;
   }
   .pdf {
     height:60vh;
