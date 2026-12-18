@@ -1,0 +1,12 @@
+<p>I developed a portable ESP32-based device for authorised wireless assessment and protocol education. It brought Wi-Fi and Bluetooth discovery and traffic observation into a handheld system.</p>
+<p>I implemented embedded C++ functionality for discovery, wireless packet capture and PCAP logging. Saving observations for later inspection made it possible to connect what appeared on the device with events in a protocol trace.</p>
+<figure><a href="/images/projects/esp32-handheld.webp"><img loading="lazy" src="/images/projects/esp32-handheld.webp" alt="Handheld ESP32 device with its front display and blue enclosure"></a>
+<figcaption>The portable assessment device in its enclosure, photographed at the Faculty of Engineering.</figcaption>
+</figure>
+<h2>Embedded implementation</h2>
+<p>The device combined a microcontroller and local display for use during controlled wireless experiments. Wi-Fi and Bluetooth discovery provided an inventory of observable devices. The interface let the operator review those observations during a session.</p>
+<figure><a href="/images/projects/wireless-device.webp" aria-label="Enlarge figure: Wiring sketch for the ESP32 wireless assessment device"><img loading="lazy" src="/images/projects/wireless-device.webp" alt="Wiring sketch for the ESP32 wireless assessment device"></a>
+<figcaption>The project wiring sketch documents how the embedded components connect.</figcaption>
+</figure>
+<h2>From observation to analysis</h2>
+<p>PCAP logging preserved captured packets for subsequent protocol-level inspection. That separation was useful in teaching: the portable device collected observations, while a workstation provided more space to examine packet fields and timing. My work covered embedded C++, protocol analysis and capture implementation in authorised environments.</p>

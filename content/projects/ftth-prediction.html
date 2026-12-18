@@ -1,0 +1,9 @@
+<p>Customer reports tell a maintenance team that a fibre connection has already failed. At SLT Digital Lab, I investigated whether changes in Optical Network Terminal telemetry could provide earlier evidence of a developing fault.</p>
+<p>I processed more than 9.7 million telemetry and fault records. Random Forest with SMOTE identified 87.35% of labelled faults in the evaluation, with 99.96% overall accuracy.</p>
+
+<h2>Turning telemetry into predictors</h2>
+<p>Using Python, I prepared ONT measurements and customer fault records for analysis, then engineered features describing changes over time, variation in signal readings and prior fault history. The prediction task was to distinguish fault-associated behaviour within a much larger population of ordinary observations.</p>
+<h2>Learning from rare faults</h2>
+<p>The class imbalance was approximately 340 to 1. I evaluated Random Forest, LightGBM and other classifiers and compared class weighting with SMOTE, which creates synthetic minority-class examples for training. The purpose was to give rare faults sufficient influence during fitting.</p>
+<h2>Reading the results</h2>
+<p>Fault recall measures the proportion of recorded faults the classifier identified. At 87.35% recall, some faults still went undetected. Because healthy observations dominate the data, overall accuracy alone says little about that operationally important failure mode. The figures describe the internship evaluation.</p><a href="/experience/">Industrial experience at SLT Digital Lab</a>

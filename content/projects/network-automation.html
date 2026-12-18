@@ -1,0 +1,11 @@
+<p>For EE8203, Design and Management of Data Networks, we modelled a four-department campus in GNS3. A three-layer network connected departmental access switches to distribution gateways and a routed core.</p>
+<p>I worked on routing and switching, repeatable device configuration, SNMP monitoring and connectivity troubleshooting. The same topology let us observe how a change to the management network affected the automation system itself.</p>
+<figure><a href="/images/projects/campus-topology.webp" aria-label="Enlarge figure: Logical campus topology showing four departmental networks"><img loading="lazy" src="/images/projects/campus-topology.webp" alt="Logical campus topology showing four departmental networks"></a>
+<figcaption>Packet Tracer logical design from the project repository. The implementation used GNS3 routers, switches and virtual machines.</figcaption>
+</figure>
+<h2>Forwarding, resilience and policy</h2>
+<p>VLANs separated departmental traffic. STP prevented switching loops and HSRP provided gateway redundancy. OSPF distributed routes across the internal network. Departmental gateways applied ACLs close to the source, while NAT/PAT at the edge supported outbound connectivity.</p>
+<h2>Configuration as an engineering workflow</h2>
+<p>Python and Netmiko handled ordered router configuration tasks. Ansible roles described VLANs, trunks, access ports and spanning-tree settings across switches. Repeated runs helped check that the device configuration had converged on the intended state.</p>
+<h2>Operations and troubleshooting</h2>
+<p>Zabbix polled devices using SNMP to track availability, interfaces and resource load. Wireshark provided packet-level evidence when reachability differed from the design. One issue arose when a single management subnet was spread across separate routed segments. Giving each department a distinct management subnet restored stable routing for automation traffic.</p>

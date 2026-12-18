@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "zt-xguard",
+    "title": "ZT-XGuard: Zero-Trust Security for O-RAN Near-RT RIC xApps",
+    "category": "Final-Year Research",
+    "date": "January to August 2026",
+    "repo": "https://github.com/janindudewmith/zt-xguard-oran-security"
+  },
+  {
+    "slug": "ftth-prediction",
+    "title": "Machine Learning-based Proactive Fault Prediction in FTTH Networks",
+    "category": "Industrial Research",
+    "date": "August to October 2025",
+    "repo": ""
+  },
+  {
+    "slug": "network-automation",
+    "title": "Enterprise Network Design, Automation and Monitoring",
+    "category": "Academic Projects",
+    "date": "June to August 2026",
+    "repo": "https://github.com/janindudewmith/campus-network-automation"
+  },
+  {
+    "slug": "wireless-security",
+    "title": "Wireless Security Assessment and Penetration Testing Tool",
+    "category": "Embedded Systems",
+    "date": "May to July 2025",
+    "repo": "https://github.com/janindudewmith/wifi-bluetooth-pen-tool"
+  },
+  {
+    "slug": "payflow",
+    "title": "PayFlow: Online Voucher Application and Approval Portal",
+    "category": "Software Engineering",
+    "date": "February to July 2025",
+    "repo": "https://github.com/janindudewmith/pay-flow"
+  }
+]

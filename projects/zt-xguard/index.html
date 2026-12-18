@@ -1,105 +1,83 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="ZT-XGuard, zero-trust security for O-RAN xApps, Janindu Dewmith, University of Ruhuna."><title>ZT-XGuard, zero-trust security for O-RAN xApps | Janindu Dewmith</title><link rel="icon" type="image/png" sizes="48x48" href="/images/profile-icon.png?v=2"><link rel="stylesheet" href="/assets/fontawesome/css/fontawesome.min.css"><link rel="stylesheet" href="/assets/fontawesome/css/solid.min.css"><link rel="stylesheet" href="/assets/fontawesome/css/brands.min.css"><link rel="stylesheet" href="/style.css"></head>
-<body id="top"><a class="skip" href="#main">Skip to content</a>
-<header class="top"><nav aria-label="Main navigation" class="nav"><a class="brand" href="/">Janindu Dewmith</a><div class="navlinks"><a href="/publications/">Publications</a><a href="/projects/" aria-current="location">Projects</a><a href="/activities/">Activities</a><a href="/credentials/">Credentials</a><a href="/files/Janindu_Dewmith_CV.pdf">CV</a></div></nav></header>
-<div class="layout"><aside aria-label="Profile" class="profile">
-  <img src="/images/profile-cropped.webp" width="210" height="210" alt="Janindu Dewmith" class="profile-photo">
-  <h2>Janindu Dewmith</h2>
-  <p class="profile-bio">Teaching Assistant @ University of Ruhuna, Sri Lanka | Wireless Communications, Computer Networks, Network Security</p>
-  <ul class="profile-contacts" aria-label="Contact details">
-    <li><span><i class="fas fa-map-marker-alt" aria-hidden="true"></i>Galle, Sri Lanka</span></li>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZT-XGuard: Zero-Trust Security for O-RAN Near-RT RIC xApps | Janindu Dewmith</title>
+  <meta name="description" content="A third-party xApp can pass admission checks and still change its behaviour after it starts running. ZT-XGuard ties evidence collected during execution to the identity of the workload responsible, so that the controller can isolate an individual xApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ZT-XGuard: Zero-Trust Security for O-RAN Near-RT RIC xApps | Janindu Dewmith">
+  <meta property="og:description" content="A third-party xApp can pass admission checks and still change its behaviour after it starts running. ZT-XGuard ties evidence collected during execution to the identity of the workload responsible, so that the controller can isolate an individual xApp.">
+  <meta property="og:url" content="https://janindudewmith.github.io/projects/zt-xguard/">
+  <meta property="og:image" content="https://janindudewmith.github.io/images/profile-cropped.webp">
+  <link rel="canonical" href="https://janindudewmith.github.io/projects/zt-xguard/">
+  <link rel="icon" href="/images/profile-icon.png?v=2" type="image/png">
+  <script src="/assets/theme.js"></script>
+  <link rel="stylesheet" href="/assets/fontawesome/css/fontawesome.min.css">
+  <link rel="stylesheet" href="/assets/fontawesome/css/solid.min.css">
+  <link rel="stylesheet" href="/assets/fontawesome/css/brands.min.css">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/assets/site.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="mast">
+  <a class="brand" href="/">Janindu Dewmith</a>
+  <button type="button" class="menu" hidden aria-controls="navigation" aria-expanded="false">Menu</button>
+  <nav id="navigation" aria-label="Main navigation"><a href="/">About Me</a>
+<a href="/publications/">Publications</a>
+<a href="/experience/">Experience</a>
+<a href="/projects/" aria-current="location">Projects</a>
+<a href="/achievements/">Achievements</a>
+<a href="/credentials/">Credentials</a>
+<a href="/activities/">Activities</a>
+<a href="/cv/">CV</a></nav>
+  <button class="theme" hidden type="button" aria-label="Switch theme"><i aria-hidden="true" class="fas fa-moon"></i></button>
+</div></header>
+<div class="layout">
+<aside aria-label="Profile">
+  <img class="portrait" src="/images/profile-cropped.webp" width="228" height="228" alt="Janindu Dewmith">
+  <div class="profile-text"><h2>Janindu Dewmith</h2>
+  <p>Teaching Assistant @ University of Ruhuna</p>
+  <p>Wireless Communications | Computer Networks | Network Security</p></div>
+  <ul class="contacts">
+    <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i>Galle, Sri Lanka</li>
     <li><a href="https://www.ruh.ac.lk/"><i class="fas fa-university" aria-hidden="true"></i><span>University of Ruhuna</span></a></li>
     <li><a href="mailto:janindudewmith@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i><span>Email</span></a></li>
     <li><a href="https://github.com/janindudewmith"><i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span></a></li>
     <li><a href="https://www.linkedin.com/in/janindudewmith"><i class="fab fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span></a></li>
   </ul>
-</aside><main id="main">
-<h1>ZT-XGuard: Zero-Trust Security for O-RAN xApps</h1>
-
-<p class="meta">
-    Final-Year Undergraduate Research Project |
-    January to August 2026
-</p>
-
-<p>
-    <a href="https://github.com/janindudewmith/zt-xguard-oran-security">
-        <i class="fab fa-github"></i> GitHub Repository
-    </a>
-    |
-    <a href="/publications/">Publication</a>
-</p>
-
-<section>
-    <h2>Overview</h2>
-
-    <p>
-        ZT-XGuard is a zero-trust security framework
-        designed for continuous trust assessment, threat
-        detection and secure containment of compromised
-        xApps within O-RAN Near-Real-Time RAN Intelligent
-        Controller (Near-RT RIC) environments.
-    </p>
-
-    <p>
-        The framework integrates workload identity,
-        runtime security monitoring, resource anomaly
-        detection and automated containment mechanisms
-        within a cloud-native O-RAN architecture.
-    </p>
-</section>
-
-<section>
-    <h2>Research Testbed</h2>
-
-    <p>
-        A cloud-native 5G/O-RAN research testbed was
-        developed using Open5GS, srsRAN, O-RAN SC RIC,
-        Kubernetes and Docker.
-    </p>
-
-    <p>
-        SPIFFE/SPIRE, Falco, Prometheus and Grafana
-        were integrated to support workload identity,
-        runtime monitoring and security observability.
-    </p>
-</section>
-
-<section>
-    <h2>My Contributions</h2>
-
-    <ul>
-        <li>Research conceptualisation and framework design.</li>
-        <li>Zero-trust architecture implementation.</li>
-        <li>Resource anomaly detector implementation.</li>
-        <li>Automated workload containment.</li>
-        <li>5G/O-RAN testbed integration.</li>
-        <li>Experimental design and performance evaluation.</li>
-        <li>Research manuscript preparation and revision.</li>
-    </ul>
-</section>
-
-<section>
-    <h2>Publication</h2>
-
-    <p>
-        <strong>
-            ZT-XGuard: A Zero-Trust Framework for Continuous
-            Trust Assessment and Secure Containment of
-            Compromised O-RAN xApps
-        </strong>
-    </p>
-
-    <p>
-        Accepted for publication at IEEE Consumer
-        Communications &amp; Networking Conference
-        (CCNC 2027), Las Vegas, USA.
-    </p>
-
-    <a href="/publications/">View publication details</a>
-</section>
-
-<p>
-    <a href="/projects/">Back to Projects</a>
-</p>
-</main></div>
-<footer><span>© 2026 Janindu Dewmith</span><a href="#top">Back to top ↑</a></footer></body></html>
+</aside>
+<main id="main"><h1>ZT-XGuard: Zero-Trust Security for O-RAN Near-RT RIC xApps</h1>
+<p class="meta"><em>Final-Year Research | January to August 2026</em></p><p>A third-party xApp can pass admission checks and still change its behaviour after it starts running. ZT-XGuard ties evidence collected during execution to the identity of the workload responsible, so that the controller can isolate an individual xApp.</p>
+<p>I helped design the trust architecture, implemented the resource detector and automated containment, and integrated the components in a cloud-native 5G research testbed.</p>
+<figure><a href="/images/projects/zt-workflow.webp" aria-label="Enlarge figure: Resource scoring, behavioural evidence and xApp trust states"><img loading="lazy" src="/images/projects/zt-workflow.webp" alt="Resource scoring, behavioural evidence and xApp trust states"></a>
+<figcaption>The resource and behavioural paths feed the same state engine. A confirmed compromise initiates workload isolation.</figcaption>
+</figure>
+<h2>From a base station to a programmable RAN</h2>
+<p>Conventional base stations integrate many radio functions within one vendor platform. Open RAN separates those functions and exposes interfaces between them. The Near-Real-Time RAN Intelligent Controller (Near-RT RIC) gives xApps access to radio measurements and control services. That programmability also places third-party code close to network operations.</p>
+<h2>Testbed and workload identity</h2>
+<p>Our research integrated Open5GS for the mobile core, srsRAN for the radio network and the O-RAN Software Community RIC. Docker packaged services, Kubernetes managed their workloads and Helm supported deployment. SPIRE attested workloads and issued SPIFFE identities, allowing trust decisions to follow a specific running workload.</p>
+<figure><a href="/images/projects/zt-testbed.webp" aria-label="Enlarge figure: Kubernetes workload inventory in the research testbed"><img loading="lazy" src="/images/projects/zt-testbed.webp" alt="Kubernetes workload inventory in the research testbed"></a>
+<figcaption>The cluster view shows the running services used to integrate the RIC and its supporting workloads.</figcaption>
+</figure>
+<h2>Evidence and trust decisions</h2>
+<p>Falco supplied kernel-level behavioural evidence. Prometheus collected resource measurements, while Grafana made changes in these signals visible during experiments. The statistical detector combined CPU, memory and network observations over time. A multivariate exponentially weighted moving average helped distinguish persistent departures from the baseline from short-lived bursts.</p>
+<p>The policy engine kept a state for each xApp. Suspicious resource behaviour prompted observation and corroboration. Confirmed compromise triggered containment. Keeping the isolated state separate allowed the framework to check whether enforcement had actually taken effect.</p>
+<h2>Verified containment</h2>
+<p>An alert alone leaves the workload running while someone investigates. Our orchestrator coordinated network restrictions, workload identity withdrawal, service endpoint isolation and node-level enforcement. Read-back checks and live probes provided evidence of isolation after a decision.</p>
+<figure><a href="/images/projects/zt-containment.webp" aria-label="Enlarge figure: Containment orchestrator and four enforcement mechanisms"><img loading="lazy" src="/images/projects/zt-containment.webp" alt="Containment orchestrator and four enforcement mechanisms"></a>
+<figcaption>The orchestrator applies controls at different layers so that isolation can be checked independently of the detector.</figcaption>
+</figure>
+<h2>Evaluation on the testbed</h2>
+<p>We measured detector timing, evaluator throughput and physical isolation separately. In the reported state-engine scaling experiment, the 95th percentile update time rose from 0.07 ms at one monitored context to 7.62 ms at 80. In a separate concurrent-containment experiment, all 26 tested isolations succeeded across batches of one to four xApps. These measurements describe the tested workloads and hardware.</p>
+<figure><a href="/images/projects/zt-detector.webp" aria-label="Enlarge figure: Detector cycle latency by number of protected telemetry streams"><img loading="lazy" src="/images/projects/zt-detector.webp" alt="Detector cycle latency by number of protected telemetry streams"></a>
+<figcaption>A separate detector-cycle experiment compares mean, 95th percentile and maximum latency across one to twelve streams.</figcaption>
+</figure>
+<p><a href="https://github.com/janindudewmith/zt-xguard-oran-security/blob/HEAD/Docs/results.md">Testbed measurements and experimental context</a></p>
+<h2>My contribution and publication</h2>
+<p>I contributed to research conceptualisation, zero-trust architecture, resource detection, containment and testbed integration. I also designed experiments, evaluated performance and prepared and revised the manuscript with my co-authors. The resulting paper was accepted for publication at IEEE CCNC 2027.</p><a href="/publications/">Publication and complete author list</a>
+<div class="actions"><a href="/projects/">All projects</a><a href="https://github.com/janindudewmith/zt-xguard-oran-security">GitHub</a></div></main>
+</div>
+<footer>Janindu Dewmith <a href="#top">Back to top</a></footer>
+</body></html>

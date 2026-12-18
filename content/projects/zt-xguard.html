@@ -1,0 +1,28 @@
+<p>A third-party xApp can pass admission checks and still change its behaviour after it starts running. ZT-XGuard ties evidence collected during execution to the identity of the workload responsible, so that the controller can isolate an individual xApp.</p>
+<p>I helped design the trust architecture, implemented the resource detector and automated containment, and integrated the components in a cloud-native 5G research testbed.</p>
+<figure><a href="/images/projects/zt-workflow.webp" aria-label="Enlarge figure: Resource scoring, behavioural evidence and xApp trust states"><img loading="lazy" src="/images/projects/zt-workflow.webp" alt="Resource scoring, behavioural evidence and xApp trust states"></a>
+<figcaption>The resource and behavioural paths feed the same state engine. A confirmed compromise initiates workload isolation.</figcaption>
+</figure>
+<h2>From a base station to a programmable RAN</h2>
+<p>Conventional base stations integrate many radio functions within one vendor platform. Open RAN separates those functions and exposes interfaces between them. The Near-Real-Time RAN Intelligent Controller (Near-RT RIC) gives xApps access to radio measurements and control services. That programmability also places third-party code close to network operations.</p>
+<h2>Testbed and workload identity</h2>
+<p>Our research integrated Open5GS for the mobile core, srsRAN for the radio network and the O-RAN Software Community RIC. Docker packaged services, Kubernetes managed their workloads and Helm supported deployment. SPIRE attested workloads and issued SPIFFE identities, allowing trust decisions to follow a specific running workload.</p>
+<figure><a href="/images/projects/zt-testbed.webp" aria-label="Enlarge figure: Kubernetes workload inventory in the research testbed"><img loading="lazy" src="/images/projects/zt-testbed.webp" alt="Kubernetes workload inventory in the research testbed"></a>
+<figcaption>The cluster view shows the running services used to integrate the RIC and its supporting workloads.</figcaption>
+</figure>
+<h2>Evidence and trust decisions</h2>
+<p>Falco supplied kernel-level behavioural evidence. Prometheus collected resource measurements, while Grafana made changes in these signals visible during experiments. The statistical detector combined CPU, memory and network observations over time. A multivariate exponentially weighted moving average helped distinguish persistent departures from the baseline from short-lived bursts.</p>
+<p>The policy engine kept a state for each xApp. Suspicious resource behaviour prompted observation and corroboration. Confirmed compromise triggered containment. Keeping the isolated state separate allowed the framework to check whether enforcement had actually taken effect.</p>
+<h2>Verified containment</h2>
+<p>An alert alone leaves the workload running while someone investigates. Our orchestrator coordinated network restrictions, workload identity withdrawal, service endpoint isolation and node-level enforcement. Read-back checks and live probes provided evidence of isolation after a decision.</p>
+<figure><a href="/images/projects/zt-containment.webp" aria-label="Enlarge figure: Containment orchestrator and four enforcement mechanisms"><img loading="lazy" src="/images/projects/zt-containment.webp" alt="Containment orchestrator and four enforcement mechanisms"></a>
+<figcaption>The orchestrator applies controls at different layers so that isolation can be checked independently of the detector.</figcaption>
+</figure>
+<h2>Evaluation on the testbed</h2>
+<p>We measured detector timing, evaluator throughput and physical isolation separately. In the reported state-engine scaling experiment, the 95th percentile update time rose from 0.07 ms at one monitored context to 7.62 ms at 80. In a separate concurrent-containment experiment, all 26 tested isolations succeeded across batches of one to four xApps. These measurements describe the tested workloads and hardware.</p>
+<figure><a href="/images/projects/zt-detector.webp" aria-label="Enlarge figure: Detector cycle latency by number of protected telemetry streams"><img loading="lazy" src="/images/projects/zt-detector.webp" alt="Detector cycle latency by number of protected telemetry streams"></a>
+<figcaption>A separate detector-cycle experiment compares mean, 95th percentile and maximum latency across one to twelve streams.</figcaption>
+</figure>
+<p><a href="https://github.com/janindudewmith/zt-xguard-oran-security/blob/HEAD/Docs/results.md">Testbed measurements and experimental context</a></p>
+<h2>My contribution and publication</h2>
+<p>I contributed to research conceptualisation, zero-trust architecture, resource detection, containment and testbed integration. I also designed experiments, evaluated performance and prepared and revised the manuscript with my co-authors. The resulting paper was accepted for publication at IEEE CCNC 2027.</p><a href="/publications/">Publication and complete author list</a>
